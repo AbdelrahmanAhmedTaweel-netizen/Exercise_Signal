@@ -1,0 +1,67 @@
+section{
+  background-color: #f4f6fb;
+  .total{
+    .items{
+      .item{
+        background-color: #4f46e5;
+        color: white;
+        text-align: center;
+        p{
+          font-size: 20px;
+        }
+
+      }
+
+    }
+  .price{
+    .item{
+      color: white;
+      text-align: center;
+      background-color: #10b981;
+      p{
+        font-size: 20px;
+      }
+    }
+  }
+}
+  .card{
+    transition-duration: .5s;
+    &:hover{
+      transform: translateY(-6px);
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+    }
+    h5{
+      font-size: 25px;
+    }
+    h6{
+      font-size: 18px;
+    }
+    .card-body {
+      .price{
+        color: #10b981;
+      }
+      .subtotal{
+        color: #94a3b8;
+      }
+    }
+  }
+}
+
+// 350 & 450
+@media (max-width: 1300px) {
+  .total{
+    .items{
+      margin-bottom: 15px;
+    }
+  }
+  .card{
+    width: 280px;
+    margin: auto;
+  }
+}
+//650
+@media (min-width: 577px) and (max-width: 1300px) {
+  .card{
+    width: initial;
+  }
+}
